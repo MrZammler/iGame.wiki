@@ -1,0 +1,1 @@
+Instructions on how to compile iGame from source on different platforms
