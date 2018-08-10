@@ -1,10 +1,11 @@
-### iGame can be compiled using VBCC on the following platforms:
+## Platforms
+iGame can be compiled using VBCC on the following platforms:
 - AmigaOS 3.x
 - Linux
 - Windows
 - MacOS (not tested, but should work in the same way as Linux)
 
-### Requirements
+## Compiler
 iGame can be compiled using **VBCC**.
 You can get VBCC for one of the supported platforms, from the official website: http://www.compilers.de/vbcc.html
 - The latest **AmigaOS** binaries are available here: http://sun.hasenbraten.de/vbcc/
@@ -15,7 +16,7 @@ Alternatively, you can always compile VBCC from source yourself to have the late
 - For Linux or Mac: https://blitterstudio.com/setting-up-an-amiga-cross-compiler/
 - For Windows: https://blitterstudio.com/setting-up-an-amiga-cross-compiler-windows/
 
-### Includes
+## Includes
 You need to have a few requirements in place, regardless of platform:
 - MUI dev package (http://aminet.net/package/dev/mui/mui38dev)
 - MCC GuiGfx (http://aminet.net/package/dev/mui/MCC_Guigfx)
@@ -23,3 +24,34 @@ You need to have a few requirements in place, regardless of platform:
 - NDK 3.9
 
 The Makefiles reference those in some pre-defined paths. Please edit those paths accordingly for your environment.
+
+## Targets
+Currently, these are the available compile targets included in the Makefiles:
+- AmigaOS 68000
+- AmigaOS 68030
+- AmigaOS 68040
+- AmigaOS 68060
+- MorphOS
+
+## Compiling iGame
+The steps to compile iGame are very similar, but each platform has a few differences. These are documented below
+
+### AmigaOS
+- You will need VBCC installed and in the PATH. You should be able to type `vc` and get a response in the Shell.
+- The supplied Makefile that can be used is `Makefile.amigaos`.
+- The Makefile assumes that the necessary Includes are available under `Devkits:sdk/classic`. Please edit the path as needed for your environment.
+
+To compile under AmigaOS, copy the contents of this repo to a directory, open a shell in that directory and run:
+
+`make -f Makefile.amigaos` - for the generic 68000 version
+
+`make -f Makefile.amigaos iGame.030` - for the 030 version
+
+`make -f Makefile.amigaos iGame.040` - for the 040 version
+
+`make -f Makefile.amigaos iGame.060` - for the 060 version
+
+`make -f Makefile.amigaos iGame.MOS` - for the MorphOS version
+
+You can also run `make -f Makefile.amigaos clean` to delete previously generated objects and binaries.
+
