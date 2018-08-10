@@ -3,7 +3,7 @@ iGame can be compiled using VBCC on the following platforms:
 - AmigaOS 3.x
 - Linux
 - Windows
-- MacOS (not tested, but should work in the same way as Linux)
+- MacOS
 
 ## Compiler
 iGame can be compiled using **VBCC**.
