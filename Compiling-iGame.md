@@ -53,5 +53,7 @@ To compile under AmigaOS, copy the contents of this repo to a directory, open a 
 
 `make -f Makefile.amigaos iGame.MOS` - for the MorphOS version
 
+The generated binary will be named `iGame` (for the default 68000 version) or `iGame.XXX` (where `XXX` is the flavor you selected), in the current directory.
+
 You can also run `make -f Makefile.amigaos clean` to delete previously generated objects and binaries.
 
