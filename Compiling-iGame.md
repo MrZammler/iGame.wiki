@@ -1,5 +1,3 @@
-# Compile iGame from source
-
 ### iGame can be compiled using VBCC on the following platforms:
 - AmigaOS 3.x
 - Linux
