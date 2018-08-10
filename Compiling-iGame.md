@@ -38,8 +38,8 @@ The steps to compile iGame are very similar, but each platform has a few differe
 
 ### AmigaOS
 - You will need VBCC installed and in the PATH. You should be able to type `vc` and get a response in the Shell.
-- The supplied Makefile that can be used is `Makefile.amigaos`.
-- The Makefile assumes that the necessary Includes are available under `Devkits:sdk/classic`. Please edit the path as needed for your environment.
+- Use `Makefile.amigaos`.
+- The Makefile assumes that the necessary Includes are located under `Devkits:sdk/classic`. Please edit these paths as needed for your environment.
 
 To compile under AmigaOS, copy the contents of this repo to a directory, open a shell in that directory and run:
 
@@ -57,3 +57,44 @@ The generated binary will be named `iGame` (for the default 68000 version) or `i
 
 You can also run `make -f Makefile.amigaos clean` to delete previously generated objects and binaries.
 
+### Windows
+- You will need VBCC installed and available in the PATH. You should be able to open up a Command Prompt or Powershell window, type `vc` and get a response. If you used the recommended Installer above, this should already be done for you.
+- Use `Makefile.Windows.mak`
+- The makefile assumes that the necessary includes are located under `D:\vbcc\`. Please edit these paths as needed for your environment.
+
+To compile under Windows, clone this repo locally, open a Command Prompt or Powershell window there and run:
+
+`make -f Makefile.Windows.mak` - for the generic 68000 version
+
+`make -f Makefile.Windows.mak iGame.030` - for the 030 version
+
+`make -f Makefile.Windows.mak iGame.040` - for the 040 version
+
+`make -f Makefile.Windows.mak iGame.060` - for the 060 version
+
+`make -f Makefile.Windows.mak iGame.MOS` - for the MorphOS version
+
+The generated binary will be named `iGame` (for the default 68000 version) or `iGame.XXX` (where `XXX` is the flavor you selected), in the current directory.
+
+You can also run `make -f Makefile.Windows.mak clean` to delete previously generated objects and binaries.
+
+### Linux / MacOS
+- You will need VBCC installed and in the PATH. You should be able to open a shell prompt, run `vc` and get a response.
+- Use `Makefile.linux`
+- The makefile assumes that the necessary includes are located under `/opt/vbcc/includes_and_libs/`. Please edit these paths as needed for your environment.
+
+To compile under Linux or MacOS, clone this repo locally, open a shell prompt and run:
+
+`make -f Makefile.linux` - for the generic 68000 version
+
+`make -f Makefile.linux iGame.030` - for the 030 version
+
+`make -f Makefile.linux iGame.040` - for the 040 version
+
+`make -f Makefile.linux iGame.060` - for the 060 version
+
+`make -f Makefile.linux iGame.MOS` - for the MorphOS version
+
+The generated binary will be named `iGame` (for the default 68000 version) or `iGame.XXX` (where `XXX` is the flavor you selected), in the current directory.
+
+You can also run `make -f Makefile.linux clean` to delete previously generated objects and binaries.
