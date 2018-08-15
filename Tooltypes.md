@@ -1,16 +1,16 @@
 Here are the supported Tooltypes that control iGame's behavior:
 
-- SCREENSHOT=WIDTHxHEIGHT
+- **SCREENSHOT=WIDTHxHEIGHT:**
 This tooltype controls the size of the screenshot to show in the GUI. Any image will be scaled to fit these dimensions. The default is half the PAL LowRes screenmode (160x128).
 
-- NOSCREENSHOT
+- **NOSCREENSHOT:**
 If specified, no game Screenshots will be loaded
 
-- FILTERUSEENTER
+- **FILTERUSEENTER:**
 This will cause the Filter field to wait for an Enter, instead of searching as you type. This can be useful for slower machines.
 
-- SAVESTATSONEXIT
+- **SAVESTATSONEXIT:**
 Use this Tooltype to let iGame know you don't need saving your game statistics each time a game is launched. Instead, it will save them when you Quit iGame. Of course, this implies that if a game crashes and the Amiga is rebooted, statistics are lost. This can also be useful if you want to reduce flash media tear and wear.
 
-- TITLESFROMDIRS
+- **TITLESFROMDIRS:**
 If this Tooltype is enabled, then the Games List will get the titles from the directory names, instead of the slave contents. This operation is much faster than scanning the slaves, but the names you get will depend on the directory names you have.
