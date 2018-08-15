@@ -6,6 +6,9 @@ This tooltype controls the size of the screenshot to show in the GUI. Any image 
 - **NOSCREENSHOT:**
 If specified, no game Screenshots will be loaded
 
+- **NOGUIGFX:**
+--> Description needed <--
+
 - **FILTERUSEENTER:**
 This will cause the Filter field to wait for an Enter, instead of searching as you type. This can be useful for slower machines.
 
