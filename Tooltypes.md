@@ -17,3 +17,6 @@ Use this Tooltype to let iGame know you don't need saving your game statistics e
 
 - **TITLESFROMDIRS:**
 If this Tooltype is enabled, then the Games List will get the titles from the directory names, instead of the slave contents. This operation is much faster than scanning the slaves, but the names you get will depend on the directory names you have.
+
+- **NOSMARTSPACES:**
+When getting the Titles from Directories, if the directory names have no spaces, iGame will attempt to insert spaces in the titles automatically. This happens based on a few rules, such as if a capital letter or a digit was detected, and if they are not in a sequence. You can use this Tooltype to disable that function completely, if you want.
