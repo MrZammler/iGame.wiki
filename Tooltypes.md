@@ -4,10 +4,10 @@ Here are the supported Tooltypes that control iGame's behavior:
 This tooltype controls the size of the screenshot to show in the GUI. Any image will be scaled to fit these dimensions. The default is half the PAL LowRes screenmode (160x128).
 
 - **NOSCREENSHOT:**
-If specified, no game Screenshots will be loaded
+If specified, no game Screenshots will be loaded. The default "igame.iff" image will be shown for all games in the list. You may want to use this if you are running iGame on a low-powered Amiga, and loading the screenshots seems a bit slow for you.
 
 - **NOGUIGFX:**
---> Description needed <--
+If specified, iGame will not use the GuiGfx library to load the images. It will instead rely on a standard MUI image loader, using Datatypes. You may want to use this option if you run into problems with the GuiGfx library in your system.
 
 - **FILTERUSEENTER:**
 This will cause the Filter field to wait for an Enter, instead of searching as you type. This can be useful for slower machines.
