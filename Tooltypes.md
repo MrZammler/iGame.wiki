@@ -1,4 +1,4 @@
-Note: Starting with version 2.0 of iGame, the settings are saved to a dedicated `igame.prefs` file.
+### Note: Starting with version 2.0 of iGame, the settings are saved to a dedicated `igame.prefs` file.
 
 Here are the supported Tooltypes that control iGame's behavior:
 
